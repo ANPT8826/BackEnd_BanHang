@@ -1,0 +1,29 @@
+{
+  "name": "backend_banhang",
+  "version": "1.0.0",
+  "description": "BackEnd",
+  "keywords": [
+    "BackEnd_BanHang"
+  ],
+  "license": "ISC",
+  "author": "An",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.15.3",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^8.6.0",
+    "swagger-ui-express": "^5.0.1",
+    "yamljs": "^0.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
